@@ -1,11 +1,13 @@
-# Friday 4 December 2026 — 37 dated stories, 9 regions
+# news-image-20261204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/sun-justin/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/sun-justin/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image that sums up Friday 4 December 2026 in world news: India's
 parliament votes a 33% women's quota into a bigger Lok Sabha, the WMO
 calls this the strongest El Nino on record, and Nvidia's CEO admits its
 chips were smuggled to China.
-
-## What it is
 
 A single Python 3 program (`main.py`, standard library only) draws a
 1024x1024 broadsheet PNG in code — no photos, no downloaded fonts, no
@@ -25,13 +27,13 @@ The page carries:
 
 ## Run it
 
-```
-python3 main.py
+```sh
+python3 main.py            # writes /output/entry.png
+ENTRY_OUT=entry.png python3 main.py
 ```
 
-Writes `/output/entry.png` (or `$ENTRY_OUT` when set). Deterministic:
-two runs produce byte-identical output. The PNG is 1024x1024 and under
-1 MiB.
+Deterministic: two runs produce byte-identical output. The PNG is
+1024x1024 and under 1 MiB. Python 3 stdlib only, no network, no clock.
 
 ## Sources
 
@@ -39,3 +41,7 @@ Every story names its outlets on the card or line. Lead stories were
 verified against: The Hindu BusinessLine, LawBeat, TBS News and Informist
 (India bills); WMO, AFP, UN News and BusinessDay (El Nino); CBS News,
 NPR, Blockonomi and Fox News (Nvidia hearing).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=1z18vzyj&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
